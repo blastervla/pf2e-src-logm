@@ -1,0 +1,1654 @@
+{
+  "resources": [
+    {
+      "id": "adapt_self__logm_",
+      "name": "Adapt Self",
+      "path": "resources/spell_adapt_self_logm.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "time_beacon__logm_",
+      "name": "Time Beacon",
+      "path": "resources/spell_time_beacon_logm.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "grandmother_spider__logm_",
+      "name": "Grandmother Spider",
+      "path": "resources/deity_grandmother_spider_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "shifting_sand__logm_",
+      "name": "Shifting Sand",
+      "path": "resources/spell_shifting_sand_logm.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "swarm_form__logm_",
+      "name": "Swarm Form",
+      "path": "resources/spell_swarm_form_logm.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "achaekek__logm_",
+      "name": "Achaekek",
+      "path": "resources/deity_achaekek_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "manacles_of_persuasion__logm_",
+      "name": "Manacles of Persuasion",
+      "path": "resources/item_manacles_of_persuasion_logm.rpg",
+      "updated_at": "2026-04-20T18:19:34.015616+00:00"
+    },
+    {
+      "id": "ymeri__logm_",
+      "name": "Ymeri",
+      "path": "resources/deity_ymeri_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "barzahk__logm_",
+      "name": "Barzahk",
+      "path": "resources/deity_barzahk_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "stag_mother_of_the_forest_of_stones__logm_",
+      "name": "Stag Mother of the Forest of Stones",
+      "path": "resources/deity_stag_mother_of_the_forest_of_stones_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "kerkamoth__logm_",
+      "name": "Kerkamoth",
+      "path": "resources/deity_kerkamoth_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "osiris__logm_",
+      "name": "Osiris",
+      "path": "resources/deity_osiris_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "magrim__logm_",
+      "name": "Magrim",
+      "path": "resources/deity_magrim_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "hyperfocus__logm_",
+      "name": "Hyperfocus",
+      "path": "resources/spell_hyperfocus_logm.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "glaive_of_the_artist__logm_",
+      "name": "Glaive of the Artist",
+      "path": "resources/item_glaive_of_the_artist_logm.rpg",
+      "updated_at": "2026-04-20T18:19:34.015154+00:00"
+    },
+    {
+      "id": "kazutal__logm_",
+      "name": "Kazutal",
+      "path": "resources/deity_kazutal_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "nurgal__logm_",
+      "name": "Nurgal",
+      "path": "resources/deity_nurgal_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "feat_syncretism__logm_",
+      "name": "Syncretism",
+      "path": "resources/feat_syncretism_logm.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "apollyon__logm_",
+      "name": "Apollyon",
+      "path": "resources/deity_apollyon_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "ayrzul__logm_",
+      "name": "Ayrzul",
+      "path": "resources/deity_ayrzul_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "doloras__logm_",
+      "name": "Doloras",
+      "path": "resources/deity_doloras_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "szuriel__logm_",
+      "name": "Szuriel",
+      "path": "resources/deity_szuriel_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "zura__logm_",
+      "name": "Zura",
+      "path": "resources/deity_zura_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "ashukharma__logm_",
+      "name": "Ashukharma",
+      "path": "resources/deity_ashukharma_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "penumbral_shroud__logm_",
+      "name": "Penumbral Shroud",
+      "path": "resources/spell_penumbral_shroud_logm.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "empty_inside__logm_",
+      "name": "Empty Inside",
+      "path": "resources/spell_empty_inside_logm.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "vildeis__logm_",
+      "name": "Vildeis",
+      "path": "resources/deity_vildeis_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "nocticula__logm_",
+      "name": "Nocticula",
+      "path": "resources/deity_nocticula_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "reflective_scales__logm_",
+      "name": "Reflective Scales",
+      "path": "resources/spell_reflective_scales_logm.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "bastet__logm_",
+      "name": "Bastet",
+      "path": "resources/deity_bastet_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "soralyon__logm_",
+      "name": "Soralyon",
+      "path": "resources/deity_soralyon_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "gyronna__logm_",
+      "name": "Gyronna",
+      "path": "resources/deity_gyronna_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "deteriorating_dust__logm_",
+      "name": "Deteriorating Dust",
+      "path": "resources/item_deteriorating_dust_logm.rpg",
+      "updated_at": "2026-04-20T18:19:34.013880+00:00"
+    },
+    {
+      "id": "nine_ring_sword__logm_",
+      "name": "Nine-Ring Sword",
+      "path": "resources/weapon_nine_ring_sword_logm.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "angazhan__logm_",
+      "name": "Angazhan",
+      "path": "resources/deity_angazhan_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "zenith_star__logm_",
+      "name": "Zenith Star",
+      "path": "resources/spell_zenith_star_logm.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "angradd__logm_",
+      "name": "Angradd",
+      "path": "resources/deity_angradd_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "miter_of_communion__logm_",
+      "name": "Miter of Communion",
+      "path": "resources/item_miter_of_communion_logm.rpg",
+      "updated_at": "2026-04-20T18:19:34.015979+00:00"
+    },
+    {
+      "id": "dwarven_pantheon__logm_",
+      "name": "Dwarven Pantheon",
+      "path": "resources/deity_dwarven_pantheon_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "kelizandri__logm_",
+      "name": "Kelizandri",
+      "path": "resources/deity_kelizandri_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "feast_of_ashes__logm_",
+      "name": "Feast of Ashes",
+      "path": "resources/spell_feast_of_ashes_logm.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "stasis__logm_",
+      "name": "Stasis",
+      "path": "resources/spell_stasis_logm.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "arazni__logm_",
+      "name": "Arazni",
+      "path": "resources/deity_arazni_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "winter_bolt__logm_",
+      "name": "Winter Bolt",
+      "path": "resources/spell_winter_bolt_logm.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "nyarlathotep__logm_",
+      "name": "Nyarlathotep",
+      "path": "resources/deity_nyarlathotep_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "feat_battle_prayer__logm_",
+      "name": "Battle Prayer",
+      "path": "resources/feat_battle_prayer_logm.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "cup_of_dust__logm_",
+      "name": "Cup of Dust",
+      "path": "resources/spell_cup_of_dust_logm.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_splinter_faith__logm_",
+      "name": "Splinter Faith",
+      "path": "resources/feat_splinter_faith_logm.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "gendowyn__logm_",
+      "name": "Gendowyn",
+      "path": "resources/deity_gendowyn_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "caustic_deteriorating_dust__logm_",
+      "name": "Caustic Deteriorating Dust",
+      "path": "resources/item_caustic_deteriorating_dust_logm.rpg",
+      "updated_at": "2026-04-20T18:19:34.014538+00:00"
+    },
+    {
+      "id": "ill_omen__logm_",
+      "name": "Ill Omen",
+      "path": "resources/spell_ill_omen_logm.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "shei__logm_",
+      "name": "Shei",
+      "path": "resources/deity_shei_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "ragdya__logm_",
+      "name": "Ragdya",
+      "path": "resources/deity_ragdya_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "iron_gut__logm_",
+      "name": "Iron Gut",
+      "path": "resources/spell_iron_gut_logm.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "lao_shu_po__logm_",
+      "name": "Lao Shu Po",
+      "path": "resources/deity_lao_shu_po_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "azathoth__logm_",
+      "name": "Azathoth",
+      "path": "resources/deity_azathoth_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "expeditious_excavation__logm_",
+      "name": "Expeditious Excavation",
+      "path": "resources/spell_expeditious_excavation_logm.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "kols__logm_",
+      "name": "Kols",
+      "path": "resources/deity_kols_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "pazuzu__logm_",
+      "name": "Pazuzu",
+      "path": "resources/deity_pazuzu_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "saloc__logm_",
+      "name": "Saloc",
+      "path": "resources/deity_saloc_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "shattering_gem__logm_",
+      "name": "Shattering Gem",
+      "path": "resources/spell_shattering_gem_logm.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "diamond_dust__logm_",
+      "name": "Diamond Dust",
+      "path": "resources/spell_diamond_dust_logm.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "xhamen_dor__logm_",
+      "name": "Xhamen-Dor",
+      "path": "resources/deity_xhamen_dor_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "mortar_of_hidden_meaning__logm_",
+      "name": "Mortar of Hidden Meaning",
+      "path": "resources/item_mortar_of_hidden_meaning_logm.rpg",
+      "updated_at": "2026-04-20T18:19:34.016250+00:00"
+    },
+    {
+      "id": "adaptive_ablation__logm_",
+      "name": "Adaptive Ablation",
+      "path": "resources/spell_adaptive_ablation_logm.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "walkena__logm_",
+      "name": "Walkena",
+      "path": "resources/deity_walkena_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "andoletta__logm_",
+      "name": "Andoletta",
+      "path": "resources/deity_andoletta_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "cernunnos__logm_",
+      "name": "Cernunnos",
+      "path": "resources/deity_cernunnos_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "feat_sacred_ki__logm_",
+      "name": "Sacred Ki",
+      "path": "resources/feat_sacred_ki_logm.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "mahathallah__logm_",
+      "name": "Mahathallah",
+      "path": "resources/deity_mahathallah_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "irez__logm_",
+      "name": "Irez",
+      "path": "resources/deity_irez_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "bottomless_stein__logm_",
+      "name": "Bottomless Stein",
+      "path": "resources/item_bottomless_stein_logm.rpg",
+      "updated_at": "2026-04-20T18:19:34.010623+00:00"
+    },
+    {
+      "id": "feat_bless_toxin__logm_",
+      "name": "Bless Toxin",
+      "path": "resources/feat_bless_toxin_logm.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "kofusachi__logm_",
+      "name": "Kofusachi",
+      "path": "resources/deity_kofusachi_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "roar_of_the_wyrm__logm_",
+      "name": "Roar of the Wyrm",
+      "path": "resources/spell_roar_of_the_wyrm_logm.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "tsukiyo__logm_",
+      "name": "Tsukiyo",
+      "path": "resources/deity_tsukiyo_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "ghlaunder__logm_",
+      "name": "Ghlaunder",
+      "path": "resources/deity_ghlaunder_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "ashava__logm_",
+      "name": "Ashava",
+      "path": "resources/deity_ashava_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "dust_storm__logm_",
+      "name": "Dust Storm",
+      "path": "resources/spell_dust_storm_logm.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "charged_javelin__logm_",
+      "name": "Charged Javelin",
+      "path": "resources/spell_charged_javelin_logm.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "imot__logm_",
+      "name": "Imot",
+      "path": "resources/deity_imot_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "lymnieris__logm_",
+      "name": "Lymnieris",
+      "path": "resources/deity_lymnieris_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "ydajisk__logm_",
+      "name": "Ydajisk",
+      "path": "resources/deity_ydajisk_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "feat_expanded_domain_initiate__logm_",
+      "name": "Expanded Domain Initiate",
+      "path": "resources/feat_expanded_domain_initiate_logm.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "dagger_of_eternal_sleep__logm_",
+      "name": "Dagger of Eternal Sleep",
+      "path": "resources/item_dagger_of_eternal_sleep_logm.rpg",
+      "updated_at": "2026-04-20T18:19:34.012880+00:00"
+    },
+    {
+      "id": "singing_bowl_of_the_versatile_stance__logm_",
+      "name": "Singing Bowl of the Versatile Stance",
+      "path": "resources/item_singing_bowl_of_the_versatile_stance_logm.rpg",
+      "updated_at": "2026-04-20T18:19:34.017069+00:00"
+    },
+    {
+      "id": "the_green_mother__logm_",
+      "name": "The Green Mother",
+      "path": "resources/deity_the_green_mother_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "feat_bless_tonic__logm_",
+      "name": "Bless Tonic",
+      "path": "resources/feat_bless_tonic_logm.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "zohls__logm_",
+      "name": "Zohls",
+      "path": "resources/deity_zohls_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "black_butterfly__logm_",
+      "name": "Black Butterfly",
+      "path": "resources/deity_black_butterfly_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "feat_sanctify_water__logm_",
+      "name": "Sanctify Water",
+      "path": "resources/feat_sanctify_water_logm.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "qi_zhong__logm_",
+      "name": "Qi Zhong",
+      "path": "resources/deity_qi_zhong_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "eiseth__logm_",
+      "name": "Eiseth",
+      "path": "resources/deity_eiseth_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "the_lost_prince__logm_",
+      "name": "The Lost Prince",
+      "path": "resources/deity_the_lost_prince_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "yamatsumi__logm_",
+      "name": "Yamatsumi",
+      "path": "resources/deity_yamatsumi_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "fallow_field__logm_",
+      "name": "Fallow Field",
+      "path": "resources/spell_fallow_field_logm.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "atreia__logm_",
+      "name": "Atreia",
+      "path": "resources/deity_atreia_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "narakaas__logm_",
+      "name": "Narakaas",
+      "path": "resources/deity_narakaas_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "esoteric_order_of_the_palatine_eye__logm_",
+      "name": "Esoteric Order of the Palatine Eye",
+      "path": "resources/deity_esoteric_order_of_the_palatine_eye_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "baalzebul__logm_",
+      "name": "Baalzebul",
+      "path": "resources/deity_baalzebul_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "zevgavizeb__logm_",
+      "name": "Zevgavizeb",
+      "path": "resources/deity_zevgavizeb_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "hshurha__logm_",
+      "name": "Hshurha",
+      "path": "resources/deity_hshurha_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "sifkesh__logm_",
+      "name": "Sifkesh",
+      "path": "resources/deity_sifkesh_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "torag_s_silver_anvil__logm_",
+      "name": "Torag's Silver Anvil",
+      "path": "resources/item_torag_s_silver_anvil_logm.rpg",
+      "updated_at": "2026-04-20T18:19:34.017403+00:00"
+    },
+    {
+      "id": "dreadsmoke_thurible__logm_",
+      "name": "Dreadsmoke Thurible",
+      "path": "resources/item_dreadsmoke_thurible_logm.rpg",
+      "updated_at": "2026-04-20T18:19:34.014787+00:00"
+    },
+    {
+      "id": "remember_the_lost__logm_",
+      "name": "Remember the Lost",
+      "path": "resources/spell_remember_the_lost_logm.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "endure__logm_",
+      "name": "Endure",
+      "path": "resources/spell_endure_logm.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "bottle_the_storm__logm_",
+      "name": "Bottle the Storm",
+      "path": "resources/spell_bottle_the_storm_logm.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "geryon__logm_",
+      "name": "Geryon",
+      "path": "resources/deity_geryon_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "extended_deteriorating_dust__logm_",
+      "name": "Extended Deteriorating Dust",
+      "path": "resources/item_extended_deteriorating_dust_logm.rpg",
+      "updated_at": "2026-04-20T18:19:34.014218+00:00"
+    },
+    {
+      "id": "hanspur__logm_",
+      "name": "Hanspur",
+      "path": "resources/deity_hanspur_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "pulura__logm_",
+      "name": "Pulura",
+      "path": "resources/deity_pulura_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "chilling_spray__logm_",
+      "name": "Chilling Spray",
+      "path": "resources/spell_chilling_spray_logm.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "oathkeepers_insignia__logm_",
+      "name": "Oathkeeper's Insignia",
+      "path": "resources/spell_oathkeeper_s_insignia_logm.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "shockwave__logm_",
+      "name": "Shockwave",
+      "path": "resources/spell_shockwave_logm.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "dispater__logm_",
+      "name": "Dispater",
+      "path": "resources/deity_dispater_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "temporary_tool__logm_",
+      "name": "Temporary Tool",
+      "path": "resources/spell_temporary_tool_logm.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "barbatos__logm_",
+      "name": "Barbatos",
+      "path": "resources/deity_barbatos_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "feat_evangelize__logm_",
+      "name": "Evangelize",
+      "path": "resources/feat_evangelize_logm.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "ketephys__logm_",
+      "name": "Ketephys",
+      "path": "resources/deity_ketephys_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "slough_skin__logm_",
+      "name": "Slough Skin",
+      "path": "resources/spell_slough_skin_logm.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "fumeiyoshi__logm_",
+      "name": "Fumeiyoshi",
+      "path": "resources/deity_fumeiyoshi_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "feat_sacred_defense__logm_",
+      "name": "Sacred Defense",
+      "path": "resources/feat_sacred_defense_logm.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "abadar_s_flawless_scale__logm_",
+      "name": "Abadar's Flawless Scale",
+      "path": "resources/item_abadar_s_flawless_scale_logm.rpg",
+      "updated_at": "2026-04-20T18:19:34.009056+00:00"
+    },
+    {
+      "id": "charon__logm_",
+      "name": "Charon",
+      "path": "resources/deity_charon_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "hastur__logm_",
+      "name": "Hastur",
+      "path": "resources/deity_hastur_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "dhalavei__logm_",
+      "name": "Dhalavei",
+      "path": "resources/deity_dhalavei_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "likha__logm_",
+      "name": "Likha",
+      "path": "resources/deity_likha_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "wadjet__logm_",
+      "name": "Wadjet",
+      "path": "resources/deity_wadjet_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "alseta__logm_",
+      "name": "Alseta",
+      "path": "resources/deity_alseta_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "animus_mine__logm_",
+      "name": "Animus Mine",
+      "path": "resources/spell_animus_mine_logm.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "acid_storm__logm_",
+      "name": "Acid Storm",
+      "path": "resources/spell_acid_storm_logm.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "dagon__logm_",
+      "name": "Dagon",
+      "path": "resources/deity_dagon_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "thoth__logm_",
+      "name": "Thoth",
+      "path": "resources/deity_thoth_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "overflowing_sorrow__logm_",
+      "name": "Overflowing Sorrow",
+      "path": "resources/spell_overflowing_sorrow_logm.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "show_the_way__logm_",
+      "name": "Show the Way",
+      "path": "resources/spell_show_the_way_logm.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "eject_soul__logm_",
+      "name": "Eject Soul",
+      "path": "resources/spell_eject_soul_logm.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "logm",
+      "name": "source_logm",
+      "path": "resources/source_source_logm.rpg",
+      "updated_at": "2026-03-23T01:11:35.851311"
+    },
+    {
+      "id": "object_memory__logm_",
+      "name": "Object Memory",
+      "path": "resources/spell_object_memory_logm.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "magdh__logm_",
+      "name": "Magdh",
+      "path": "resources/deity_magdh_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "dammerich__logm_",
+      "name": "Dammerich",
+      "path": "resources/deity_dammerich_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "parch__logm_",
+      "name": "Parch",
+      "path": "resources/spell_parch_logm.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "erecura__logm_",
+      "name": "Erecura",
+      "path": "resources/deity_erecura_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "selket__logm_",
+      "name": "Selket",
+      "path": "resources/deity_selket_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "monad__logm_",
+      "name": "Monad",
+      "path": "resources/deity_monad_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "dahak__logm_",
+      "name": "Dahak",
+      "path": "resources/deity_dahak_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "font_of_serenity__logm_",
+      "name": "Font of Serenity",
+      "path": "resources/spell_font_of_serenity_logm.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "thamir__logm_",
+      "name": "Thamir",
+      "path": "resources/deity_thamir_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "the_lantern_king__logm_",
+      "name": "The Lantern King",
+      "path": "resources/deity_the_lantern_king_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "ra__logm_",
+      "name": "Ra",
+      "path": "resources/deity_ra_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "nalinivati__logm_",
+      "name": "Nalinivati",
+      "path": "resources/deity_nalinivati_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "droskar__logm_",
+      "name": "Droskar",
+      "path": "resources/deity_droskar_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "baphomet__logm_",
+      "name": "Baphomet",
+      "path": "resources/deity_baphomet_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "divine_plagues__logm_",
+      "name": "Divine Plagues",
+      "path": "resources/spell_divine_plagues_logm.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "korada__logm_",
+      "name": "Korada",
+      "path": "resources/deity_korada_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "jaidi__logm_",
+      "name": "Jaidi",
+      "path": "resources/deity_jaidi_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "god_calling__logm_",
+      "name": "God Calling",
+      "path": "resources/deity_god_calling_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "shax__logm_",
+      "name": "Shax",
+      "path": "resources/deity_shax_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "folgrit__logm_",
+      "name": "Folgrit",
+      "path": "resources/deity_folgrit_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "delay_consequence__logm_",
+      "name": "Delay Consequence",
+      "path": "resources/spell_delay_consequence_logm.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "lament__logm_",
+      "name": "Lament",
+      "path": "resources/spell_lament_logm.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "general_susumu__logm_",
+      "name": "General Susumu",
+      "path": "resources/deity_general_susumu_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "naderi__logm_",
+      "name": "Naderi",
+      "path": "resources/deity_naderi_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "raumya__logm_",
+      "name": "Raumya",
+      "path": "resources/deity_raumya_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "matravash__logm_",
+      "name": "Matravash",
+      "path": "resources/deity_matravash_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "lysianassa__logm_",
+      "name": "Lysianassa",
+      "path": "resources/deity_lysianassa_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "withering_grasp__logm_",
+      "name": "Withering Grasp",
+      "path": "resources/spell_withering_grasp_logm.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "sairazul__logm_",
+      "name": "Sairazul",
+      "path": "resources/deity_sairazul_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "milani__logm_",
+      "name": "Milani",
+      "path": "resources/deity_milani_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "valmallos__logm_",
+      "name": "Valmallos",
+      "path": "resources/deity_valmallos_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "diomazul__logm_",
+      "name": "Diomazul",
+      "path": "resources/deity_diomazul_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "nivi_rhombodazzle__logm_",
+      "name": "Nivi Rhombodazzle",
+      "path": "resources/deity_nivi_rhombodazzle_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "bes__logm_",
+      "name": "Bes",
+      "path": "resources/deity_bes_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "imbrex__logm_",
+      "name": "Imbrex",
+      "path": "resources/deity_imbrex_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "alglenweis__logm_",
+      "name": "Alglenweis",
+      "path": "resources/deity_alglenweis_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "mephistopheles__logm_",
+      "name": "Mephistopheles",
+      "path": "resources/deity_mephistopheles_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "groetus__logm_",
+      "name": "Groetus",
+      "path": "resources/deity_groetus_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "feat_charlatan__logm_",
+      "name": "Charlatan",
+      "path": "resources/feat_charlatan_logm.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "share_burden__logm_",
+      "name": "Share Burden",
+      "path": "resources/spell_share_burden_logm.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "casandalee__logm_",
+      "name": "Casandalee",
+      "path": "resources/deity_casandalee_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "otolmens__logm_",
+      "name": "Otolmens",
+      "path": "resources/deity_otolmens_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "trelmarixian__logm_",
+      "name": "Trelmarixian",
+      "path": "resources/deity_trelmarixian_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "dutiful_challenge__logm_",
+      "name": "Dutiful Challenge",
+      "path": "resources/spell_dutiful_challenge_logm.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "lissala__logm_",
+      "name": "Lissala",
+      "path": "resources/deity_lissala_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "share_lore__logm_",
+      "name": "Share Lore",
+      "path": "resources/spell_share_lore_logm.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "asterism__logm_",
+      "name": "Asterism",
+      "path": "resources/spell_asterism_logm.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "whirling_scarves__logm_",
+      "name": "Whirling Scarves",
+      "path": "resources/spell_whirling_scarves_logm.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "ghostly_transcription__logm_",
+      "name": "Ghostly Transcription",
+      "path": "resources/spell_ghostly_transcription_logm.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "mother_vulture__logm_",
+      "name": "Mother Vulture",
+      "path": "resources/deity_mother_vulture_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "anticipate_peril__logm_",
+      "name": "Anticipate Peril",
+      "path": "resources/spell_anticipate_peril_logm.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "ragadahn__logm_",
+      "name": "Ragadahn",
+      "path": "resources/deity_ragadahn_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "abraxas__logm_",
+      "name": "Abraxas",
+      "path": "resources/deity_abraxas_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "shoanti_animism__logm_",
+      "name": "Shoanti Animism",
+      "path": "resources/deity_shoanti_animism_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "message_rune__logm_",
+      "name": "Message Rune",
+      "path": "resources/spell_message_rune_logm.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "elven_pantheon__logm_",
+      "name": "Elven Pantheon",
+      "path": "resources/deity_elven_pantheon_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "befuddle__logm_",
+      "name": "Befuddle",
+      "path": "resources/spell_befuddle_logm.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "liberating_command__logm_",
+      "name": "Liberating Command",
+      "path": "resources/spell_liberating_command_logm.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "lahkgya__logm_",
+      "name": "Lahkgya",
+      "path": "resources/deity_lahkgya_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "mammon__logm_",
+      "name": "Mammon",
+      "path": "resources/deity_mammon_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "yuelral__logm_",
+      "name": "Yuelral",
+      "path": "resources/deity_yuelral_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "lady_jingxi__logm_",
+      "name": "Lady Jingxi",
+      "path": "resources/deity_lady_jingxi_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "lady_nanbyo__logm_",
+      "name": "Lady Nanbyo",
+      "path": "resources/deity_lady_nanbyo_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "kabriri__logm_",
+      "name": "Kabriri",
+      "path": "resources/deity_kabriri_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "daikitsu__logm_",
+      "name": "Daikitsu",
+      "path": "resources/deity_daikitsu_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "arshea__logm_",
+      "name": "Arshea",
+      "path": "resources/deity_arshea_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "foul_miasma__logm_",
+      "name": "Foul Miasma",
+      "path": "resources/spell_foul_miasma_logm.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "ectoplasmic_interstice__logm_",
+      "name": "Ectoplasmic Interstice",
+      "path": "resources/spell_ectoplasmic_interstice_logm.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "yog_sothoth__logm_",
+      "name": "Yog-Sothoth",
+      "path": "resources/deity_yog_sothoth_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "redact__logm_",
+      "name": "Redact",
+      "path": "resources/spell_redact_logm.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "swarmsense__logm_",
+      "name": "Swarmsense",
+      "path": "resources/spell_swarmsense_logm.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "chamidu__logm_",
+      "name": "Chamidu",
+      "path": "resources/deity_chamidu_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "ylimancha__logm_",
+      "name": "Ylimancha",
+      "path": "resources/deity_ylimancha_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "gravity_well__logm_",
+      "name": "Gravity Well",
+      "path": "resources/spell_gravity_well_logm.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "narriseminek__logm_",
+      "name": "Narriseminek",
+      "path": "resources/deity_narriseminek_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "the_godclaw__logm_",
+      "name": "The Godclaw",
+      "path": "resources/deity_the_godclaw_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "feat_mortal_healing__logm_",
+      "name": "Mortal Healing",
+      "path": "resources/feat_mortal_healing_logm.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "brigh__logm_",
+      "name": "Brigh",
+      "path": "resources/deity_brigh_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "agitate__logm_",
+      "name": "Agitate",
+      "path": "resources/spell_agitate_logm.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "eritrice__logm_",
+      "name": "Eritrice",
+      "path": "resources/deity_eritrice_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "raised_by_belief__logm_",
+      "name": "Raised by Belief",
+      "path": "resources/background_raised_by_belief_logm.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "laws_of_mortality__logm_",
+      "name": "Laws of Mortality",
+      "path": "resources/deity_laws_of_mortality_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "dranngvit__logm_",
+      "name": "Dranngvit",
+      "path": "resources/deity_dranngvit_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "apsu__logm_",
+      "name": "Apsu",
+      "path": "resources/deity_apsu_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "besmara__logm_",
+      "name": "Besmara",
+      "path": "resources/deity_besmara_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "kostchtchie__logm_",
+      "name": "Kostchtchie",
+      "path": "resources/deity_kostchtchie_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "horus__logm_",
+      "name": "Horus",
+      "path": "resources/deity_horus_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "jaidz__logm_",
+      "name": "Jaidz",
+      "path": "resources/deity_jaidz_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "brand_the_impenitent__logm_",
+      "name": "Brand the Impenitent",
+      "path": "resources/spell_brand_the_impenitent_logm.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "gruhastha__logm_",
+      "name": "Gruhastha",
+      "path": "resources/deity_gruhastha_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "shyka__logm_",
+      "name": "Shyka",
+      "path": "resources/deity_shyka_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "ma_at__logm_",
+      "name": "Ma'at",
+      "path": "resources/deity_ma_at_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "tanagaar__logm_",
+      "name": "Tanagaar",
+      "path": "resources/deity_tanagaar_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "shizuru__logm_",
+      "name": "Shizuru",
+      "path": "resources/deity_shizuru_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "sivanah__logm_",
+      "name": "Sivanah",
+      "path": "resources/deity_sivanah_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "moloch__logm_",
+      "name": "Moloch",
+      "path": "resources/deity_moloch_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "ragathiel__logm_",
+      "name": "Ragathiel",
+      "path": "resources/deity_ragathiel_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "feat_blessed_blood__logm_",
+      "name": "Blessed Blood",
+      "path": "resources/feat_blessed_blood_logm.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "sobek__logm_",
+      "name": "Sobek",
+      "path": "resources/deity_sobek_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "winlas__logm_",
+      "name": "Winlas",
+      "path": "resources/deity_winlas_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "sturovenen__logm_",
+      "name": "Sturovenen",
+      "path": "resources/deity_sturovenen_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "isis__logm_",
+      "name": "Isis",
+      "path": "resources/deity_isis_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "tether__logm_",
+      "name": "Tether",
+      "path": "resources/spell_tether_logm.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "hathor__logm_",
+      "name": "Hathor",
+      "path": "resources/deity_hathor_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "draconic_barrage__logm_",
+      "name": "Draconic Barrage",
+      "path": "resources/spell_draconic_barrage_logm.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "trudd__logm_",
+      "name": "Trudd",
+      "path": "resources/deity_trudd_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "rat_catcher_trident__logm_",
+      "name": "Rat-catcher Trident",
+      "path": "resources/item_rat_catcher_trident_logm.rpg",
+      "updated_at": "2026-04-20T18:19:34.016772+00:00"
+    },
+    {
+      "id": "lucky_rabbit_s_foot__logm_",
+      "name": "Lucky Rabbit's Foot",
+      "path": "resources/item_lucky_rabbit_s_foot_logm.rpg",
+      "updated_at": "2026-04-20T18:19:34.015349+00:00"
+    },
+    {
+      "id": "ng__logm_",
+      "name": "Ng",
+      "path": "resources/deity_ng_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "yaezhing__logm_",
+      "name": "Yaezhing",
+      "path": "resources/deity_yaezhing_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "falayna__logm_",
+      "name": "Falayna",
+      "path": "resources/deity_falayna_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "grundinnar__logm_",
+      "name": "Grundinnar",
+      "path": "resources/deity_grundinnar_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "nhimbaloth__logm_",
+      "name": "Nhimbaloth",
+      "path": "resources/deity_nhimbaloth_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "count_ranalc__logm_",
+      "name": "Count Ranalc",
+      "path": "resources/deity_count_ranalc_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "anubis__logm_",
+      "name": "Anubis",
+      "path": "resources/deity_anubis_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "fungal_hyphae__logm_",
+      "name": "Fungal Hyphae",
+      "path": "resources/spell_fungal_hyphae_logm.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "cyth_v_sug__logm_",
+      "name": "Cyth-V'sug",
+      "path": "resources/deity_cyth_v_sug_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "chaldira__logm_",
+      "name": "Chaldira",
+      "path": "resources/deity_chaldira_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "ephemeral_hazards__logm_",
+      "name": "Ephemeral Hazards",
+      "path": "resources/spell_ephemeral_hazards_logm.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "ardad_lili__logm_",
+      "name": "Ardad Lili",
+      "path": "resources/deity_ardad_lili_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "acidic_burst__logm_",
+      "name": "Acidic Burst",
+      "path": "resources/spell_acidic_burst_logm.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "sun_wukong__logm_",
+      "name": "Sun Wukong",
+      "path": "resources/deity_sun_wukong_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "halcamora__logm_",
+      "name": "Halcamora",
+      "path": "resources/deity_halcamora_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "door_to_beyond__logm_",
+      "name": "Door to Beyond",
+      "path": "resources/spell_door_to_beyond_logm.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "sangpotshi__logm_",
+      "name": "Sangpotshi",
+      "path": "resources/deity_sangpotshi_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "hei_feng__logm_",
+      "name": "Hei Feng",
+      "path": "resources/deity_hei_feng_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "sekhmet__logm_",
+      "name": "Sekhmet",
+      "path": "resources/deity_sekhmet_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "ranginori__logm_",
+      "name": "Ranginori",
+      "path": "resources/deity_ranginori_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "belial__logm_",
+      "name": "Belial",
+      "path": "resources/deity_belial_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "kurgess__logm_",
+      "name": "Kurgess",
+      "path": "resources/deity_kurgess_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "feat_numb_to_death__logm_",
+      "name": "Numb to Death",
+      "path": "resources/feat_numb_to_death_logm.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "arundhat__logm_",
+      "name": "Arundhat",
+      "path": "resources/deity_arundhat_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "zyphus__logm_",
+      "name": "Zyphus",
+      "path": "resources/deity_zyphus_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "bolka__logm_",
+      "name": "Bolka",
+      "path": "resources/deity_bolka_logm.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "necklace_of_knives__logm_",
+      "name": "Necklace of Knives",
+      "path": "resources/item_necklace_of_knives_logm.rpg",
+      "updated_at": "2026-04-20T18:19:34.016484+00:00"
+    },
+    {
+      "id": "feat_environmental_grace__logm_",
+      "name": "Environmental Grace",
+      "path": "resources/feat_environmental_grace_logm.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    }
+  ]
+}
